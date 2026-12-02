@@ -42,6 +42,7 @@
 
 | Проект | Что внутри |
 | :--- | :--- |
+| **[AVANGARD](https://github.com/G0d0v/avangard-marketplace)** | Маркетплейс цифровых товаров: Seller Studio, редактор баннеров, Telegram Mini App, поддержка, арбитраж и ИИ-помощники с лимитами расходов. Исходники на TypeScript, React и PostgreSQL; сделки в sandbox |
 | **[Портфолио Telegram WebApp](https://github.com/G0d0v/telegram-webapp-portfolio)** | Пять визуальных направлений: Astra Route, ANY VPN, Luna VPN, Паук VPN и Agora. Скриншоты, пользовательские сценарии и анимация платёжного чека |
 | **[ANY VPN](https://github.com/G0d0v/any-vpn-showcase)** | Кейс пользовательской WebApp и панели ANY VPN CONTROL: интерфейсы, анимации, подписки и архитектура сервиса |
 | **[LunaVPN для Windows](https://github.com/G0d0v/LunaVPN-programm)** | VPN-клиент с выборочным туннелированием для игр и приложений, Electron, sing-box и серверная часть с подписками и оплатой |
